@@ -1,3 +1,27 @@
+/* Cross-browser consistency fixes */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+input,
+textarea,
+button {
+    font-family: inherit;
+    -webkit-appearance: none;
+    appearance: none;
+}
 body {
     background-color: lightblue;
     font-family: Arial, sans-serif;
