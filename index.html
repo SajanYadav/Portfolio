@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sajan Kumar | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <main>
+      <header>
+        <h1>My Portfolio</h1>
+      </header>
+
+      <nav>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section id="home" class="home-section">
+          <div class="profile-img">
+              <img src="Pasted 11-11-2026 at 11.39.02.png" alt="Sajan Kumar profile photo">
+          </div>
+          <div class="intro-text">
+              <h1>Hi, I'm <span class="highlight">Sajan Kumar</span></h1>
+              <h2>First-Year Computer Science Student</h2>
+              <p>Welcome to my portfolio website! Explore my journey, skills and projects.</p>
+              <div class="nav-buttons">
+                  <a href="#about" class="btn btn-primary">About Me &rarr;</a>
+                  <a href="#projects" class="btn btn-secondary">View Projects &rarr;</a>
+              </div>
+          </div>
+      </section>
+
+      <section id="about" class="section-container">
+          <h2>About Me</h2>
+          <div class="card">
+              <h3>A Passionate Web Developer</h3>
+              <p>I love building web applications and exploring new technologies. My interests include coding, photography, and gaming. My goal is to become a skilled developer and contribute to innovative projects.</p>
+          </div>
+      </section>
+
+      <section id="education" class="section-container">
+          <h2>Education</h2>
+          <div class="card grid-layout">
+              <div class="timeline-item">
+                  <h3>B.Tech in Computer Science (AI &amp; ML)</h3>
+                  <p>Bosscoder School of Technology | 2026 - 2030</p>
+              </div>
+              <div class="timeline-item">
+                  <h3>12th Grade (Bihar Board)</h3>
+                  <p>S.J.S. College, Kurtha | Graduated 2025</p>
+              </div>
+          </div>
+      </section>
+
+      <section id="skills" class="section-container">
+          <h2>My Skills</h2>
+          <div class="card">
+              <div class="skill-item">
+                  <span>HTML</span>
+                  <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+              </div>
+              <div class="skill-item">
+                  <span>CSS</span>
+                  <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+              </div>
+              <div class="skill-item">
+                  <span>Java</span>
+                  <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+              </div>
+              <div class="skill-item">
+                  <span>Communication</span>
+                  <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+              </div>
+          </div>
+      </section>
+
+      <!-- Yahan se projects JS module (render.js) automatically daalega -->
+      <section id="projects" class="section-container">
+          <h2>Projects</h2>
+          <div id="projects-list" class="grid-layout"></div>
+      </section>
+
+      <section id="hobbies-achievements" class="section-container grid-layout">
+          <div class="card">
+              <h2>Hobbies</h2>
+              <ul>
+                  <li>🎮 Gaming (BGMI)</li>
+                  <li>🏎️ Formula 1 (Red Bull Racing Watching)</li>
+                  <li>🎵 Music</li>
+              </ul>
+          </div>
+          <div class="card">
+              <h2>Achievements</h2>
+              <ul>
+                  <li>🏆 TCS iON Career Edge Certified</li>
+                  <li>🏅 Hackathon Participant (2026)</li>
+              </ul>
+          </div>
+      </section>
+
+      <section id="contact" class="section-container">
+          <h2>Contact</h2>
+          <div class="card">
+              <form action="#" method="POST" class="contact-form">
+                  <input type="text" placeholder="Name" required>
+                  <input type="email" placeholder="Email" required>
+                  <textarea placeholder="Message" rows="5" required></textarea>
+                  <button type="submit" class="btn btn-primary">Send Message</button>
+              </form>
+              <div class="social-links">
+                  <a href="https://www.linkedin.com/in/sajan-yadav-597273373/">LinkedIn</a>
+                  <a href="https://github.com/SajanYadav">GitHub</a>
+              </div>
+          </div>
+      </section>
+    </main>
+
+    <!-- IMPORTANT: type="module" zaroori hai ES6 modules ke liye -->
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
