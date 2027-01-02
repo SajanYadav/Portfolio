@@ -23,6 +23,7 @@
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
+        <button type="button" id="theme-toggle" aria-pressed="false">Dark mode</button>
       </nav>
 
       <section id="home" class="home-section">
@@ -57,7 +58,7 @@
               </div>
               <div class="timeline-item">
                   <h3>12th Grade (Bihar Board)</h3>
-                  <p>S.J.S. College, Kurtha | Graduated 2025</p>
+                  <p>S.J.S. College, Kurtha | Graduated 2026</p>
               </div>
           </div>
       </section>
@@ -110,11 +111,12 @@
       <section id="contact" class="section-container">
           <h2>Contact</h2>
           <div class="card">
-              <form action="#" method="POST" class="contact-form">
-                  <input type="text" placeholder="Name" required>
-                  <input type="email" placeholder="Email" required>
-                  <textarea placeholder="Message" rows="5" required></textarea>
+              <form id="contact-form" class="contact-form" novalidate>
+                  <input type="text" id="contact-name" placeholder="Name" required>
+                  <input type="email" id="contact-email" placeholder="Email" required>
+                  <textarea id="contact-message" placeholder="Message" rows="5" required></textarea>
                   <button type="submit" class="btn btn-primary">Send Message</button>
+                  <p id="form-feedback" role="status" aria-live="polite"></p>
               </form>
               <div class="social-links">
                   <a href="https://www.linkedin.com/in/sajan-yadav-597273373/">LinkedIn</a>

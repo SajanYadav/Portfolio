@@ -100,3 +100,38 @@ button {
     padding: 10px;
     border: none;
 }
+/* Theme Variables */
+:root {
+  --bg: #add8e6;
+  --surface: #ffffff;
+  --text: #1f2937;
+  --accent: #00008b;
+}
+
+[data-theme="dark"] {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --text: #f1f5f9;
+  --accent: #93c5fd;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.card, nav, .home-section {
+  background-color: var(--surface);
+  color: var(--text);
+}
+
+/* Smooth transitions & reduced-motion support */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
